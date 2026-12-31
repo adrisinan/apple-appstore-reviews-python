@@ -1,0 +1,36 @@
+[
+  {
+    "recordType": "review",
+    "id": "review:us:284882215:14869496998",
+    "appId": "284882215",
+    "reviewId": "14869496998",
+    "author": "reviewer_a",
+    "rating": 1,
+    "version": "589.0.0",
+    "title": "Login issue after update",
+    "content": "Please fix the login issue after the latest release.",
+    "voteSum": 7,
+    "voteCount": 9,
+    "updatedAt": "2026-12-03T22:37:24-07:00",
+    "country": "us",
+    "appUrl": "https://apps.apple.com/us/app/id284882215",
+    "scrapedAt": "2026-12-05T10:00:00.000Z"
+  },
+  {
+    "recordType": "review",
+    "id": "review:us:284882215:14860111222",
+    "appId": "284882215",
+    "reviewId": "14860111222",
+    "author": "aso_researcher",
+    "rating": 5,
+    "version": "588.1.0",
+    "title": "Much faster now",
+    "content": "The 2026 redesign is smooth and the feed loads instantly.",
+    "voteSum": 0,
+    "voteCount": 0,
+    "updatedAt": "2026-11-29T08:15:00-07:00",
+    "country": "us",
+    "appUrl": "https://apps.apple.com/us/app/id284882215",
+    "scrapedAt": "2026-12-05T10:00:00.000Z"
+  }
+]
