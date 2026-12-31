@@ -1,0 +1,9 @@
+{
+  "mode": "reviews",
+  "appIds": ["284882215"],
+  "country": "us",
+  "reviewSort": "mostrecent",
+  "maxItems": 2,
+  "maxReviewPagesPerApp": 1,
+  "requestDelayMs": 200
+}
