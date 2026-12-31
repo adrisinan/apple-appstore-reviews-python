@@ -1,0 +1,12 @@
+{
+  "packageSlug": "apple-appstore-reviews-python",
+  "actorSlug": "apple-appstore-intel",
+  "actorId": "adrisin~apple-appstore-intel",
+  "storeUrl": "https://apify.com/adrisin/apple-appstore-intel",
+  "utmParams": {
+    "utm_source": "github",
+    "utm_medium": "satellite_repo",
+    "utm_campaign": "apple_appstore_reviews"
+  },
+  "affiliateCode": null
+}
